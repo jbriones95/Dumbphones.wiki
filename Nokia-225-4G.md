@@ -1,0 +1,1 @@
+![](https://images.ctfassets.net/wcfotm6rrl7u/5uyhTl5ogITSAm7vWiI6U3/4998094efee23d2e53223352ce50d372/nokia_225_4G-og.jpg)
