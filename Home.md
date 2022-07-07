@@ -6,5 +6,7 @@
 * [Mudita Pure](https://github.com/jbriones95/Dumbphones/wiki/Mudita-Pure)
 
 ## Feature Phones 
+* [Nokia 225 4G](https://github.com/jbriones95/Dumbphones/wiki/Nokia-225-4G)
+
 
 ## Smart Feature Phones (GPS, Messaging Apps, etc)
