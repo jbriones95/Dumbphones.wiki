@@ -7,4 +7,4 @@
 
 ## Feature Phones 
 
-## Smart Feature Phones
+## Smart Feature Phones (GPS, Messaging Apps, etc)
