@@ -2,7 +2,8 @@
 
 ## Minimalist Voice Phones 
 * [Light Phone 2](https://github.com/jbriones95/Dumbphones/wiki/Light-Phone-2)
-
+* [Punkt MP02](https://github.com/jbriones95/Dumbphones/wiki/Punkt-MP02)
+* Mudita Pure
 ## Feature Phones 
 
 ## Smart Feature Phones
