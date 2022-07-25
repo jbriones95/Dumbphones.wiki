@@ -1,4 +1,3 @@
-# Side (Middle) Button Menu
 
 LightOS v76 (76-release)
 Firmware Version 4101.0.A.0083
